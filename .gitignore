@@ -35,6 +35,7 @@ CMakeSettings.json
 
 # Installer payload produced on a machine
 installer/payload/
+installer/GenesisAlphaMod.exe
 
 # OS
 Thumbs.db

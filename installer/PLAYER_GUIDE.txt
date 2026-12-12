@@ -1,0 +1,31 @@
+Genesis Alpha One — multiplayer mod installer
+============================================
+
+What this does
+--------------
+This is not a change inside the Unreal game .exe. A small helper program runs in the
+background for friend-list join and direct player-to-player networking. When you start
+the game from Steam, the installer’s launcher starts that helper, then starts the game.
+
+Before you install
+------------------
+1. Own Genesis Alpha One on Steam (app 712190).
+2. Put GenesisAlphaMod.exe in the installer folder next to Install-GenesisAlphaMod.ps1.
+   (This file is not on GitHub; build it yourself or get it from whoever gave you the mod.)
+
+Install
+-------
+1. Double-click Install-GenesisAlphaMod.bat (or run Install-GenesisAlphaMod.ps1).
+2. The script finds your Steam install, copies the mod into the game folder, and replaces
+   Genesis.exe with a launcher (your original is saved as Genesis.exe.original).
+
+Play
+----
+- Start the game from Steam as usual.
+- To invite a friend: run GenesisAlphaMod.exe from the game’s GenesisAlphaMod folder with
+  --host --invite <their SteamID64> (see Steam profile URL).
+- Friend joins with --steam-join, or direct IP if Steam is down.
+
+Uninstall
+---------
+Run Uninstall-GenesisAlphaMod.ps1 from this folder. It restores Genesis.exe.original.
