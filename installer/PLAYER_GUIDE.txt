@@ -15,7 +15,7 @@ Before you install
 
 Install
 -------
-1. Double-click Install-GenesisAlphaMod.bat (or run Install-GenesisAlphaMod.ps1).
+1. Double-click GenesisInstaller.exe.
 2. The installer searches Steam libraries on your PC for Genesis Alpha One.
 3. A small window opens with an editable text box showing the detected game folder.
    Change the path if you need to, then click Yes to install or No to cancel.
